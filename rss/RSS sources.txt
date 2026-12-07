@@ -47,3 +47,55 @@ Title: SSbusinessAndMarket
 https://fortune.com/feed/fortune-feeds/?id=3230629
 http://feeds.marketwatch.com/marketwatch/bulletins
 
+Title: topicalRecords
+https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22world+record%22+when:2d
+https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22Guinness+World+Records%22+when:3d
+https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22record-breaking%22+OR+%22breaks+record%22+when:2d
+https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22world%27s+oldest%22+OR+%22world%27s+largest%22+OR+%22world%27s+longest%22+when:3d
+https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22world%27s+youngest%22+OR+%22world%27s+biggest%22+OR+%22world%27s+tallest%22+when:3d
+
+Title: topicalTrending
+https://trends.google.com/trending/rss?geo=US
+https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q=%22goes+viral%22+OR+%22went+viral%22+when:2d
+https://knowyourmeme.com/news.rss
+
+Title: topicalEntertainment
+https://variety.com/feed/
+https://www.billboard.com/feed/
+https://deadline.com/feed/
+https://feeds.npr.org/1048/rss.xml
+https://pitchfork.com/rss/news/
+https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=en-US&gl=US&ceid=US:en
+
+Title: topicalGaming
+https://feeds.ign.com/ign/all
+https://www.gamespot.com/feeds/mashup/
+https://www.polygon.com/rss/index.xml
+https://kotaku.com/rss
+
+Title: topicalSports
+https://www.espn.com/espn/rss/news
+https://www.cbssports.com/rss/headlines/
+https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en
+
+Title: topicalFeelGood
+https://rss.upi.com/news/odd_news.rss
+https://www.goodnewsnetwork.org/feed/
+https://www.upworthy.com/feeds/feed.rss
+https://laughingsquid.com/feed/
+https://www.boredpanda.com/feed/
+https://www.dogster.com/feed
+https://www.mentalfloss.com/rss.xml
+
+Title: topicalFood
+https://www.delish.com/rss/all.xml/
+https://www.eater.com/rss/index.xml
+https://www.thekitchn.com/main.rss
+
+Title: topicalWonder
+https://www.smithsonianmag.com/rss/smart-news/
+https://www.livescience.com/feeds/all
+https://www.sciencealert.com/feed
+https://www.atlasobscura.com/feeds/latest
+https://www.nasa.gov/feed/
+
